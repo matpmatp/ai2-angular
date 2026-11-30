@@ -1,0 +1,19 @@
+<section class="random-box">
+  <h2>Losowanie od 1 do {{ max() }}</h2>
+
+  <button type="button" (click)="draw()">
+    Losuj liczbę
+  </button>
+
+  @if (number() !== null) {
+    <p class="number">
+      Wylosowana liczba: {{ number() }}
+    </p>
+
+    @if (isLowerHalf()) {
+      <p class="lower">dolna połowa wartości</p>
+    } @else {
+      <p class="upper">górna połowa wartości</p>
+    }
+  }
+</section>

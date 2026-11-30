@@ -1,0 +1,29 @@
+:host {
+  display: block;
+  margin-bottom: 20px;
+}
+
+.random-box {
+  padding: 16px;
+  border: 1px solid #aaa;
+  border-radius: 8px;
+  background-color: rgba(255, 255, 255, 0.9);
+}
+
+h2 {
+  margin-top: 0;
+}
+
+.number {
+  font-weight: bold;
+}
+
+.lower {
+  color: green;
+  font-weight: bold;
+}
+
+.upper {
+  color: red;
+  font-weight: bold;
+}

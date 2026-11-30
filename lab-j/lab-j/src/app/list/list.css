@@ -1,0 +1,31 @@
+.list-box {
+  padding: 16px;
+  border: 1px solid #aaa;
+  border-radius: 8px;
+  background-color: rgba(255, 255, 255, 0.9);
+}
+
+h2 {
+  margin-top: 0;
+}
+
+form {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+ul {
+  padding-left: 20px;
+}
+
+li {
+  margin: 10px 0;
+}
+
+a {
+  margin-left: 15px;
+  color: red;
+  cursor: pointer;
+}
