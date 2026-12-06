@@ -1,0 +1,17 @@
+<h2>Szczegóły osoby</h2>
+
+<p>ID: {{ id }}</p>
+
+@if (person; as p) {
+  <section class="person">
+    <h3>{{ p.firstName }} {{ p.lastName }}</h3>
+
+    <p>Wiek: {{ p.age }}</p>
+
+    <h4>Adres</h4>
+
+    <p>Miasto: {{ p.address.city }}</p>
+    <p>Ulica: {{ p.address.street }}</p>
+    <p>Kod pocztowy: {{ p.address.postCode }}</p>
+  </section>
+}

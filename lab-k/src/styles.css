@@ -1,0 +1,40 @@
+body {
+  margin: 0;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  color: #333;
+  background: url("https://placehold.co/100x100/FFFFFF/EFEFEF/png?text=55600");
+}
+
+* {
+  box-sizing: border-box;
+}
+
+a {
+  color: #365fa0;
+}
+
+button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 4px;
+  background-color: #365fa0;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #29497c;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+input {
+  padding: 8px;
+  border: 1px solid #bbb;
+  border-radius: 4px;
+  font: inherit;
+}
