@@ -1,0 +1,49 @@
+.task-list {
+  list-style: none;
+  padding: 0;
+}
+
+.task-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.task-title {
+  flex: 1;
+  overflow-wrap: anywhere;
+}
+
+.task-deadline {
+  color: #666;
+  font-size: 14px;
+}
+
+.task-form {
+  display: flex;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.task-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.completed .task-title {
+  text-decoration: line-through;
+  color: #888;
+}
+.archive-button {
+  margin-top: 16px;
+  background: #526579;
+}
+
+.archive-button:hover {
+  background: #3d4d5e;
+}

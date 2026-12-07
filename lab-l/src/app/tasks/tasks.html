@@ -1,0 +1,57 @@
+<h2>Bieżące zadania</h2>
+
+<form class="task-form" (ngSubmit)="addTask()">
+  <label>
+    Nazwa zadania
+
+    <input
+      type="text"
+      name="title"
+      [(ngModel)]="newTask.title"
+      placeholder="Wpisz nazwę zadania"
+    >
+  </label>
+
+  <label>
+    Termin wykonania
+
+    <input
+      type="date"
+      name="deadline"
+      [(ngModel)]="newTask.deadline"
+    >
+  </label>
+
+  <button type="submit">Dodaj zadanie</button>
+</form>
+
+<ul class="task-list">
+  @for (task of tasks; track task.id) {
+    <li class="task-row" [class.completed]="task.completed">
+      <input
+        type="checkbox"
+        [(ngModel)]="task.completed"
+        (change)="handleChange(task)"
+        aria-label="Status wykonania zadania"
+      >
+
+      <span class="task-title">
+        {{ task.title }}
+      </span>
+
+      <span class="task-deadline">
+        {{ task.deadline ? (task.deadline | date:'dd.MM.yyyy') : 'Bez terminu' }}
+      </span>
+    </li>
+  } @empty {
+    <li>Brak bieżących zadań.</li>
+  }
+</ul>
+
+<button
+  type="button"
+  class="archive-button"
+  (click)="archiveCompleted()"
+>
+  Archive Completed
+</button>

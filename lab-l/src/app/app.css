@@ -1,0 +1,47 @@
+:host {
+  display: block;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+header,
+main,
+footer {
+  padding: 20px;
+  margin-bottom: 16px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  background: white;
+}
+
+header {
+  border-top: 4px solid #365fa0;
+}
+
+h1 {
+  margin: 0 0 10px;
+}
+
+header p {
+  margin: 0;
+}
+
+main {
+  min-height: 200px;
+}
+
+footer {
+  text-align: center;
+  font-size: 14px;
+  color: #666;
+}
+
+nav {
+  display: flex;
+  gap: 20px;
+  margin-top: 16px;
+}
+
+nav a {
+  font-weight: bold;
+}

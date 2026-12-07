@@ -1,0 +1,33 @@
+.archive-list {
+  list-style: none;
+  padding: 0;
+}
+
+.archive-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.task-info {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  overflow-wrap: anywhere;
+}
+
+.task-info span {
+  color: #666;
+  font-size: 14px;
+}
+
+.delete-button {
+  background: #b63d3d;
+}
+
+.delete-button:hover {
+  background: #922f2f;
+}
