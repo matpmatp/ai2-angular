@@ -1,0 +1,40 @@
+.task-form {
+  display: flex;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.task-form mat-form-field {
+  flex: 1;
+  min-width: 220px;
+}
+
+.task-form button {
+  margin-top: 8px;
+}
+
+.task-list {
+  display: grid;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.task-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.task-info {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  overflow-wrap: anywhere;
+}
+
+.completed .task-title {
+  text-decoration: line-through;
+  opacity: 0.65;
+}

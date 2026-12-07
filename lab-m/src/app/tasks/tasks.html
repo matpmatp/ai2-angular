@@ -1,0 +1,87 @@
+<h2>Bieżące zadania</h2>
+
+<form class="task-form" (ngSubmit)="addTask()">
+  <mat-form-field appearance="outline">
+    <mat-label>Nazwa zadania</mat-label>
+
+    <input
+      matInput
+      type="text"
+      name="title"
+      [(ngModel)]="newTask.title"
+    >
+
+    <mat-hint>Wpisz nazwę nowego zadania</mat-hint>
+  </mat-form-field>
+
+  <mat-form-field appearance="outline">
+    <mat-label>Termin wykonania</mat-label>
+
+    <input
+      matInput
+      name="deadline"
+      [matDatepicker]="picker"
+      [(ngModel)]="newTask.deadline"
+    >
+
+    <mat-hint>Wybierz opcjonalny termin z kalendarza</mat-hint>
+
+    <mat-datepicker-toggle
+      matIconSuffix
+      [for]="picker"
+    >
+    </mat-datepicker-toggle>
+
+    <mat-datepicker #picker></mat-datepicker>
+  </mat-form-field>
+
+  <button
+    matButton="filled"
+    type="submit"
+    [disabled]="!canAddTask()"
+  >
+    Dodaj zadanie
+  </button>
+</form>
+
+<div class="task-list">
+  @for (task of tasks; track task.id) {
+    <mat-card
+      appearance="outlined"
+      class="task-card"
+      [class.completed]="task.completed"
+    >
+      <mat-card-content>
+        <div class="task-row">
+          <mat-checkbox
+            [(ngModel)]="task.completed"
+            (change)="handleChange(task)"
+            aria-label="Status wykonania zadania"
+          >
+          </mat-checkbox>
+
+          <div class="task-info">
+            <strong class="task-title">
+              {{ task.title }}
+            </strong>
+
+            <span>
+              {{ task.deadline ? (task.deadline | date:'dd.MM.yyyy') : 'Bez terminu' }}
+            </span>
+          </div>
+        </div>
+      </mat-card-content>
+    </mat-card>
+  } @empty {
+    <p>Brak bieżących zadań.</p>
+  }
+</div>
+
+<button
+  matButton="outlined"
+  type="button"
+  [disabled]="!canArchiveCompleted()"
+  (click)="archiveCompleted()"
+>
+  Archive Completed
+</button>

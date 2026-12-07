@@ -1,0 +1,43 @@
+@baseUrl = http://localhost:54600/todos
+@taskId = s_ZYafUwLfg
+
+### 1. Pobranie wszystkich zadań
+GET {{baseUrl}}/
+Accept: application/json
+
+### 2. Dodanie nowego zadania
+POST {{baseUrl}}/
+Content-Type: application/json
+
+{
+  "id": "",
+  "title": "First Task",
+  "deadline": "2030-01-01",
+  "completed": false,
+  "archived": false
+}
+
+### 3. Oznaczenie zadania jako wykonane
+PUT {{baseUrl}}/{{taskId}}
+Content-Type: application/json
+
+{
+  "title": "First Task",
+  "deadline": "2030-01-01",
+  "completed": true,
+  "archived": false
+}
+
+### 4. Przeniesienie zadania do archiwum
+PUT {{baseUrl}}/{{taskId}}
+Content-Type: application/json
+
+{
+  "title": "First Task",
+  "deadline": "2030-01-01",
+  "completed": true,
+  "archived": true
+}
+
+### Usunięcie dodanego zadania
+DELETE http://localhost:54600/todos/vB7RMLPl4L8

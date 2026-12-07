@@ -1,0 +1,8 @@
+.archive-list {
+  display: grid;
+  gap: 12px;
+}
+
+mat-card-title {
+  overflow-wrap: anywhere;
+}

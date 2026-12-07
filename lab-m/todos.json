@@ -1,0 +1,61 @@
+{
+  "todos": [
+    {
+      "id": "1",
+      "title": "Hello World",
+      "deadline": "1900-01-01",
+      "completed": true,
+      "archived": false
+    },
+    {
+      "completed": true,
+      "archived": false,
+      "title": "zadanie",
+      "deadline": "2026-12-31",
+      "id": "TN356UK0_FA"
+    },
+    {
+      "completed": true,
+      "archived": true,
+      "title": "zadanie2",
+      "deadline": "2026-12-31",
+      "id": "Q3F98rKI5ik"
+    },
+    {
+      "completed": true,
+      "archived": false,
+      "title": "zadanie3",
+      "deadline": "2026-12-31",
+      "id": "3vmr20NT9G8"
+    },
+    {
+      "completed": false,
+      "archived": false,
+      "title": "zadanie4",
+      "deadline": "2026-12-31",
+      "id": "S9o79JkxKv0"
+    },
+    {
+      "completed": false,
+      "archived": false,
+      "title": "zadanie5",
+      "deadline": "2026-12-31",
+      "id": "rbfPQrhHrnM"
+    },
+    {
+      "completed": false,
+      "archived": false,
+      "title": "zadanie6",
+      "deadline": "2026-12-31",
+      "id": "I3f6jfwd1m0"
+    },
+    {
+      "completed": false,
+      "archived": false,
+      "title": "zadanie7",
+      "deadline": "2026-12-31",
+      "id": "5_BWyxbwRtg"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
